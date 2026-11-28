@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: corujao-delivery
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: ADMIN_PASSWORD
+        value: "1234"
+      - key: NODE_VERSION
+        value: "20"

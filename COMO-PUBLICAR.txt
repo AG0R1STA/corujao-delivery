@@ -1,0 +1,52 @@
+========================================
+  LINK FIXO DA LOJA — PASSO A PASSO
+  (Render.com — gratuito)
+========================================
+
+1) Crie uma conta em: https://render.com
+   (pode entrar com Google)
+
+2) No GitHub:
+   - Crie uma conta em https://github.com (se não tiver)
+   - Crie um repositório NOVO (ex: corujao-delivery)
+   - Envie TODOS os arquivos desta pasta para o repositório
+     (pode usar o site do GitHub: "uploading an existing file"
+      ou o app GitHub Desktop)
+
+3) No Render:
+   - Clique em "New +" → "Web Service"
+   - Conecte o repositório do GitHub
+   - Configure assim:
+        Name: corujao-delivery
+        Runtime: Node
+        Build Command:  npm install && npm run build
+        Start Command:  npm start
+        Instance type: Free
+   - Em Environment Variables, adicione:
+        ADMIN_PASSWORD = 1234
+        (depois troque por uma senha forte)
+
+4) Clique em "Create Web Service" e espere 3–8 minutos.
+
+5) Quando ficar "Live", o Render mostra o link, tipo:
+      https://corujao-delivery.onrender.com
+
+   ESSE é o link fixo para divulgar!
+
+   Cliente:  https://seu-link.onrender.com
+   Admin:    https://seu-link.onrender.com/admin
+             senha: a que você colocou em ADMIN_PASSWORD
+
+----------------------------------------
+IMPORTANTE (plano grátis do Render):
+- Se ninguém acessar por ~15 min, o site “dorme”.
+  O próximo acesso demora 30–60 segundos para acordar.
+- Os dados (pedidos, produtos) ficam salvos no servidor,
+  mas se o Render recriar o serviço do zero, pode
+  perder dados. Para uso real forte, depois migramos
+  para banco de dados.
+
+----------------------------------------
+Trocar a senha do admin depois:
+No painel do Render → Environment → ADMIN_PASSWORD
+========================================
